@@ -1,0 +1,137 @@
+{
+  "commit": "cb85987",
+  "source": "origin/main",
+  "capturedAt": "2026-11-30T20:15:14.243Z",
+  "captures": [
+    {
+      "filename": "apotheca-desktop-01-home-dashboard-1440x1000-2x-full.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 2880,
+        "height": 2148
+      }
+    },
+    {
+      "filename": "apotheca-desktop-02-active-study-session-1440x1000-2x-full.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 2880,
+        "height": 2000
+      }
+    },
+    {
+      "filename": "apotheca-desktop-03-medication-library-1440x1000-2x-full.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 2880,
+        "height": 2000
+      }
+    },
+    {
+      "filename": "apotheca-desktop-04-herbarium-gallery-1440x1000-2x-full.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 2880,
+        "height": 3042
+      }
+    },
+    {
+      "filename": "apotheca-desktop-05-master-valerian-tutor-1440x1000-2x-full.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 2880,
+        "height": 2436
+      }
+    },
+    {
+      "filename": "apotheca-mobile-01-home-dashboard-390x844-2x-full.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 780,
+        "height": 2960
+      }
+    },
+    {
+      "filename": "apotheca-mobile-02-active-study-session-390x844-2x-full.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 780,
+        "height": 1802
+      }
+    },
+    {
+      "filename": "apotheca-mobile-03-medication-library-390x844-2x-full.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 780,
+        "height": 2416
+      }
+    },
+    {
+      "filename": "apotheca-mobile-04-herbarium-gallery-390x844-2x-full.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 780,
+        "height": 4274
+      }
+    },
+    {
+      "filename": "apotheca-mobile-05-master-valerian-tutor-390x844-2x-full.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scale": 2,
+      "fullPage": true,
+      "pngPixels": {
+        "width": 780,
+        "height": 3438
+      }
+    }
+  ]
+}
